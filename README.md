@@ -3,6 +3,10 @@
 How image resolution (ground sampling distance, GSD) affects crack detection in drone imagery,
 tested on bridge concrete and linked to Sentinel-1 InSAR (EGMS) bridge displacement.
 
+## Repository
+This is the group's working repository: https://github.com/reliablejoseph30/bridge-crack-gsd
+The submitted archive (COMP11131_A2_Group_Code_Archive.zip) is a snapshot of it at submission (December 2026).
+
 ## Folder layout
 | Folder | Contents |
 |---|---|
